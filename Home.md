@@ -5,6 +5,13 @@ This wiki is all about the dtlTraders and will explain all features from basics 
 You can also find some things about the dtlCore plugin here too as it is used to allow this plugin to work. 
 
 ## About
+
+dtlTraders is a shop plugin for CraftBukkit servers. It depends on Citizens 2, Vault and any economy and permission plugin that is able to hook into vault's API.
+
+This plugin supports almost all custom item attributes from Vanilla minecraft, and comes with automatic support for a lot of custom items from other plugins. 
+
+The basic trader setup is easy as hell where as more advanced users are able to set different prices for different peaople depending on permissions. 
+
 ## Installation
 ## Basic knowledge 
 ## Advanced topics
