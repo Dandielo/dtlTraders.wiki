@@ -13,6 +13,15 @@ This plugin supports almost all custom item attributes from Vanilla minecraft, a
 The basic trader setup is easy as hell where as more advanced users are able to set different prices for different peaople depending on permissions. 
 
 ## Installation
+
+The installation is straight forward like for almost each bukkit plugin, you just put the plugin .jar file into the plugins folder and it will work :) 
+
+just keep in mind that you will need these plugins to make it actually work: 
+- dtlCore 
+- Ctizens2 
+- Vault
+- Any economy plugin (Vault compatible)
+- Any permission plugin (Vault compatible)
 ## Basic knowledge 
 ## Advanced topics
 ## Examples
