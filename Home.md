@@ -22,6 +22,25 @@ just keep in mind that you will need these plugins to make it actually work:
 - Vault
 - Any economy plugin (Vault compatible)
 - Any permission plugin (Vault compatible)
+
 ## Basic knowledge 
+
+The basic trader setup consists of one command and the GUI manager, and a few tabs i that manager GUI.
+
+A Better description can be found here. [todo]
+
 ## Advanced topics
+
+### Limits (GUI) 
+### Stock flags (GUI) 
+### Buy stock (GUI) 
+
+### Commands (chat) 
+### Patterns (yaml) 
+### Currencies (yaml/chat) 
+
+### Extending dtlTraders 
+
 ## Examples
+
+Some examples 
